@@ -1,0 +1,24 @@
+# DB Trips API Documentation (v6.db.transport.rest)
+# This API endpoint is used to get the full journey details of a specific trip.
+
+# Endpoint:
+# GET https://v6.db.transport.rest/trips/{tripId}
+
+# Example Usage:
+# If you have a tripId from the departures list (e.g., "1|12345|..."):
+# curl "https://v6.db.transport.rest/trips/1%7C12345%7C..."
+
+# Important:
+# The {tripId} usually contains special characters like '|' which MUST be URL-encoded.
+# In Python requests, this is handled automatically if passed correctly, 
+# or you can use urllib.parse.quote().
+
+# What it returns:
+# - List of all 'stopovers' (stations) for this train.
+# - Arrival/Departure times for every station.
+# - Delays at every station (allowing you to see WHERE the delay started).
+# - Sometimes includes 'polyline' (Lat/Lon coordinates of the path).
+
+# Documentation Link:
+# https://v6.db.transport.rest/api.html#get-trips-id
+
