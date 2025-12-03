@@ -9,6 +9,9 @@ __pycache__/
 .cursor/
 .env
 
+# Python virtual environments
+venv/
+
 # Ignore temporary scripts (optional, keep if you want to track them)
 test_apis.py
 inspect_data_sources.py
